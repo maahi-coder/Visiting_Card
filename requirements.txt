@@ -1,0 +1,6 @@
+streamlit
+easyocr
+opencv-python
+gspread
+oauth2client
+pandas
